@@ -3,104 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سپهر شارقی | طراحی و ساخت سایت</title>
-    <link rel="stylesheet" href="nemone_kar.css">
-
+    <title>کافه دارچین | قهوه، شیرینی و آرامش</title>
+    <link rel="stylesheet" href="coffee_shop.css">
 </head>
 <body>
 
+    <!-- ===== نوار بالا ===== -->
     <header class="top">
-        <a class="logo" href="#">سپهر شارقی</a>
-        <nav>
-            <a href="#projects">نمونه‌کارها</a>
-            <a href="#contact" class="nav-btn">سفارش سایت</a>
-        </nav>
+        <div class="wrap bar">
+            <a class="logo" href="#">کافه <span>دارچین</span></a>
+            <nav>
+                <a href="#about">درباره ما</a>
+                <a href="#menu">منو</a>
+                <a href="#visit">آدرس و ساعت کار</a>
+            </nav>
+            <a class="btn small" href="#visit">رزرو میز</a>
+        </div>
     </header>
 
     <main>
-       
-        <section class="intro">
-            <p class="small">سلام، من سپهر شارقی هستم</p>
-            <h1>سایتت رو <span>می‌سازم</span><br>ساده و تمیز.</h1>
-            <p class="lead">اینجا نمونه‌کارهام رو می‌بینی. اگه سایتی می‌خوای توی تلگرام بهم پیام بده.</p>
-            <div class="actions">
-                <a class="btn primary" href="#contact">سفارش سایت</a>
-                <a class="btn" href="#projects">دیدن نمونه‌کارها</a>
+
+        <!-- ===== معرفی ===== -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">قهوه‌ی تازه، هر روز</p>
+                    <h1>جایی برای یه <em>فنجون</em> آرامش.</h1>
+                    <p class="lead">دانه‌های قهوه رو هر هفته تازه برشته می‌کنیم و کنار شیرینی‌های خونگی سرو می‌کنیم.</p>
+                    <div class="actions">
+                        <a class="btn" href="#menu">دیدن منو</a>
+                        <a class="btn ghost" href="#visit">آدرس کافه</a>
+                    </div>
+                </div>
+                <div class="hero-img" data-label="عکس کافه">
+                   <img src="coffee_shop_image/akscoffee.webp" alt="">
+                </div>
             </div>
         </section>
 
-        <section id="projects" class="projects">
-            <h2>نمونه‌کارها</h2>
+        <!-- ===== درباره ما ===== -->
+        <section id="about" class="about">
+            <div class="wrap">
+                <h2>داستان ما</h2>
+                <p class="about-text">کافه دارچین با یه عشق ساده شروع شد: قهوه‌ی خوب و فضایی که آدم دلش نخواد ازش بره. اینجا هر فنجون با دقت دم می‌شه و هر شیرینی همون روز پخته می‌شه.</p>
 
-            <div class="grid">
+                <div class="stats">
+                    <div><b>۱۲+</b><span>نوع قهوه</span></div>
+                    <div><b>۱۰۰٪</b><span>دانه‌ی تازه</span></div>
+                    <div><b>۷ روز</b><span>باز هستیم</span></div>
+                </div>
+            </div>
+        </section>
 
-                <article class="project">
-                    <div class="thumb">
-                        <img src="image_nemoke_kar/shop.webp" alt="فروشگاه pc shop">
-                    </div>
-                    <div class="body">
-                        <h3>فروشگاه قطعات کامپیوتر</h3>
-                        <p>سایت فروشگاهی با کارت محصولات، منوی بالا و طراحی راست‌چین.</p>
-                        <ul class="tags">
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>JavaScript</li>
-                        </ul>
-                        <a class="view" href="shop/index.html" target="_blank" rel="noopener">مشاهده پروژه ←</a>
-                    </div>
-                </article>
+        <!-- ===== منو ===== -->
+        <section id="menu" class="menu">
+            <div class="wrap">
+                <h2>منوی کافه</h2>
+                <div class="tabs" id="tabs"></div>
+                <div class="items" id="items"></div>
+            </div>
+        </section>
 
-                <article class="project">
-                    <div class="thumb">
-                        <img src="image_nemoke_kar/cafe.webp" alt="کافه دارچین">
-                    </div>
-                    <div class="body">
-                        <h3>کافه دارچین</h3>
-                        <p>سایت کافی شاپ </p>
-                        <ul class="tags">
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>JavaScript</li>
-                        </ul>
-                        <a class="view" href="coffee/index.html" target="_blank" rel="noopener">مشاهده پروژه ←</a>
-                    </div>
-                </article>
-
-                <article class="project">
-                    <div class="thumb">
-                    <img src="image_nemoke_kar/gym.webp" alt="باشگاه آهن">
-                    </div>
-                    <div class="body">
-                        <h3>باشگاه آهن </h3>
-                        <p>باشگاه اهن برای ساخت بدن خود </p>
-                        <ul class="tags">
-                            <li>HTML </li>
-                            <li>CSS</li>
-                            <li>JavaScript</li>
-                        </ul>
-                        <a class="view" href="gym/index.html" target="_blank" rel="noopener">مشاهده پروژه ←</a>
-                    </div>
-                </article>
-
+        <!-- ===== آدرس و ساعت کار ===== -->
+        <section id="visit" class="visit">
+            <div class="wrap visit-grid">
+                <div>
+                    <h2>به ما سر بزن</h2>
+                    <ul class="info">
+                        <li><b>آدرس</b><span>تهران، خیابان نمونه، پلاک ۱۲</span></li>
+                        <li><b>تلفن</b><span dir="ltr">021-12345678</span></li>
+                        <li><b>ساعت کار</b><span>همه‌ی روزها، ۸ صبح تا ۱۱ شب</span></li>
+                    </ul>
+                    <a class="btn" href="tel:02112345678">تماس برای رزرو</a>
+                </div>
+                <div class="map" data-label="نقشه">
+                    <span>اینجا نقشه یا عکس کافه می‌ره</span>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer id="contact" class="contact">
-        <h2>سایت می‌خوای؟</h2>
-        <p>ایده‌ت رو توی تلگرام برام بنویس تا درباره‌ی پروژه و قیمتش صحبت کنیم.</p>
-        <a id="tg-link" class="btn primary big" href="#" target="_blank" rel="noopener">
-            پیام در تلگرام <span id="tg-text" dir="ltr"></span>
-        </a>
+    <footer class="footer">
+        <div class="wrap">
+            <b>کافه دارچین</b>
+            <span>قهوه‌ی خوب، لحظه‌های خوب</span>
+        </div>
     </footer>
 
-    <script>
-
-        const TELEGRAM_ID = "SRG_Z0";
-
-        document.getElementById("tg-link").href = "https://t.me/" + TELEGRAM_ID;
-        document.getElementById("tg-text").textContent = "@" + TELEGRAM_ID;
-    </script>
-
+    <script src="coffee_shop.js"></script>
 </body>
 </html>
