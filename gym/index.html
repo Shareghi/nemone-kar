@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>باشگاه آهن | بدنسازی و کلاس‌های گروهی</title>
+    <link rel="stylesheet" href="bashgah.css">
+</head>
+<body>
+
+    <header class="top">
+        <div class="wrap bar">
+            <a class="logo" href="#">آهن<i></i></a>
+            <nav>
+                <a href="#schedule">برنامه‌ی کلاس‌ها</a>
+                <a href="#plans">عضویت</a>
+                <a href="#coaches">مربی‌ها</a>
+                <a href="#faq">سؤالات</a>
+            </nav>
+            <a class="btn small" href="#join">ثبت‌نام</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <p class="kicker">باشگاه بدنسازی · پونک، تهران</p>
+                    <h1>بدنت رو بساز </h1>
+                    <p class="lead">۲۴ دستگاه، ۸ کلاس گروهی در هفته و مربی‌هایی که اسم تو رو یاد می‌گیرن. جلسه‌ی اول رایگانه.</p>
+                    <div class="actions">
+                        <a class="btn" href="#join">جلسه‌ی رایگان بگیر</a>
+                        <a class="btn ghost" href="#schedule">برنامه‌ی کلاس‌ها</a>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="sticker">اولین جلسه<br>رایگان</div>
+                    <svg viewBox="0 0 420 260" class="dumbbell">
+                        <g transform="rotate(-14 210 130)">
+                            <rect x="70" y="120" width="280" height="20" rx="10" fill="#151515"/>
+                            <rect x="26" y="60" width="38" height="140" rx="10" fill="#151515"/>
+                            <rect x="70" y="80" width="28" height="100" rx="8" fill="#3a3a3a"/>
+                            <rect x="356" y="60" width="38" height="140" rx="10" fill="#151515"/>
+                            <rect x="322" y="80" width="28" height="100" rx="8" fill="#3a3a3a"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="wrap numbers">
+                <div><b>۴۲۰+</b><span>عضو فعال</span></div>
+                <div><b>۸</b><span>کلاس گروهی در هفته</span></div>
+                <div><b>۶ تا ۲۴</b><span>ساعت کاری روزانه</span></div>
+                <div><b>۳</b><span>مربی با مدرک بین‌المللی</span></div>
+            </div>
+        </section>
+
+        <!-- ===== نوار متحرک ===== -->
+        <div class="marquee" dir="ltr" aria-hidden="true">
+            <div class="track">
+                <span>قدرت</span><span>استقامت</span><span>انعطاف</span><span>تغذیه</span><span>تمرکز</span>
+                <span>قدرت</span><span>استقامت</span><span>انعطاف</span><span>تغذیه</span><span>تمرکز</span>
+                <span>قدرت</span><span>استقامت</span><span>انعطاف</span><span>تغذیه</span><span>تمرکز</span>
+                <span>قدرت</span><span>استقامت</span><span>انعطاف</span><span>تغذیه</span><span>تمرکز</span>
+            </div>
+        </div>
+
+        <!-- ===== برنامه‌ی کلاس‌ها ===== -->
+        <section id="schedule" class="schedule">
+            <div class="wrap">
+                <div class="head">
+                    <h2>برنامه‌ی هفتگی</h2>
+                    <p>روز رو انتخاب کن و کلاس‌های اون روز رو ببین.</p>
+                </div>
+                <div class="days" id="days"></div>
+                <div class="classes" id="classes"></div>
+            </div>
+        </section>
+
+        <!-- ===== عضویت ===== -->
+        <section id="plans" class="plans">
+            <div class="wrap">
+                <div class="head">
+                    <h2>پلن‌های عضویت</h2>
+                    <p>بدون هزینه‌ی ثبت‌نام و بدون قرارداد پیچیده.</p>
+                </div>
+
+                <div class="plan-grid">
+                    <article class="plan">
+                        <h3>ماهانه</h3>
+                        <p class="price"><b>۹۸۰٬۰۰۰</b> <span>تومان / ماه</span></p>
+                        <ul>
+                            <li>دسترسی به سالن بدنسازی</li>
+                            <li>کمد شخصی</li>
+                            <li>برنامه‌ی تمرینی پایه</li>
+                        </ul>
+                        <button class="btn ghost full pick" data-plan="ماهانه">انتخاب پلن</button>
+                    </article>
+
+                    <article class="plan featured">
+                        <span class="flag">محبوب‌ترین</span>
+                        <h3>سه‌ماهه</h3>
+                        <p class="price"><b>۲٬۴۹۰٬۰۰۰</b> <span>تومان / ۳ ماه</span></p>
+                        <ul>
+                            <li>همه‌ی امکانات پلن ماهانه</li>
+                            <li>همه‌ی کلاس‌های گروهی</li>
+                            <li>برنامه‌ی تمرینی شخصی</li>
+                            <li>سنجش ترکیب بدن</li>
+                        </ul>
+                        <button class="btn full pick" data-plan="سه‌ماهه">انتخاب پلن</button>
+                    </article>
+
+                    <article class="plan">
+                        <h3>سالانه</h3>
+                        <p class="price"><b>۷٬۹۰۰٬۰۰۰</b> <span>تومان / سال</span></p>
+                        <ul>
+                            <li>همه‌ی امکانات پلن سه‌ماهه</li>
+                            <li>۴ جلسه‌ی تمرین خصوصی</li>
+                            <li>مشاوره‌ی تغذیه</li>
+                        </ul>
+                        <button class="btn ghost full pick" data-plan="سالانه">انتخاب پلن</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== مربی‌ها ===== -->
+        <section id="coaches" class="coaches">
+            <div class="wrap">
+                <div class="head">
+                    <h2>مربی‌ها</h2>
+                </div>
+                <div class="coach-grid">
+                    <article class="coach">
+                        <div class="avatar a1">ک</div>
+                        <h3>کیان رحیمی</h3>
+                        <p class="role">قدرتی و بدنسازی</p>
+                        <p>۹ سال سابقه‌ی مربی‌گری، مدرک NASM. تمرکزش روی تکنیک درست و پیشرفت تدریجیه.</p>
+                    </article>
+                    <article class="coach">
+                        <div class="avatar a2">م</div>
+                        <h3>مانی صادقی</h3>
+                        <p class="role">کراس‌فیت و HIIT</p>
+                        <p>قهرمان سابق مسابقات دانشگاهی. کلاس‌هاش پر انرژی و کوتاهه.</p>
+                    </article>
+                    <article class="coach">
+                        <div class="avatar a3">س</div>
+                        <h3>سارا نیک‌پور</h3>
+                        <p class="role">یوگا و انعطاف</p>
+                        <p>مدرس یوگا با ۷ سال تجربه. کلاس‌هاش برای همه‌ی سطح‌ها مناسبه.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ثبت‌نام ===== -->
+        <section id="join" class="join">
+            <div class="wrap join-grid">
+                <div class="join-text">
+                    <h2>جلسه‌ی رایگانت رو رزرو کن</h2>
+                    <p>اسم و شماره‌ات رو بنویس. توی ۲۴ ساعت باهات تماس می‌گیریم و زمان جلسه رو هماهنگ می‌کنیم.</p>
+                    <ul>
+                        <li>بدون تعهد و بدون پرداخت</li>
+                        <li>تور سالن و آشنایی با دستگاه‌ها</li>
+                        <li>برنامه‌ی پیشنهادی مربی</li>
+                    </ul>
+                </div>
+
+                <form id="form" class="form" novalidate>
+                    <label>
+                        نام و نام خانوادگی
+                        <input id="name" type="text" placeholder="مثلاً علی احمدی" autocomplete="name">
+                        <small class="err" id="err-name"></small>
+                    </label>
+                    <label>
+                        شماره‌ی موبایل
+                        <input id="phone" type="tel" placeholder="09123456789" inputmode="numeric" dir="ltr" autocomplete="tel">
+                        <small class="err" id="err-phone"></small>
+                    </label>
+                    <label>
+                        پلن مورد نظر
+                        <select id="plan">
+                            <option value="">هنوز مطمئن نیستم</option>
+                            <option>ماهانه</option>
+                            <option>سه‌ماهه</option>
+                            <option>سالانه</option>
+                        </select>
+                    </label>
+                    <button class="btn full" type="submit">ثبت درخواست</button>
+                    <p class="ok" id="ok" hidden></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== سؤالات ===== -->
+        <section id="faq" class="faq">
+            <div class="wrap">
+                <div class="head"><h2>سؤالات متداول</h2></div>
+                <details>
+                    <summary>اگه تا حالا ورزش نکرده باشم چی؟</summary>
+                    <p>مشکلی نیست. مربی‌ها توی جلسه‌ی اول سطحت رو می‌سنجن و یه برنامه‌ی ساده و تدریجی بهت می‌دن.</p>
+                </details>
+                <details>
+                    <summary>می‌تونم عضویتم رو متوقف کنم؟</summary>
+                    <p>آره. توی پلن سه‌ماهه و سالانه می‌تونی در صورت سفر یا بیماری، عضویتت رو تا یک ماه متوقف کنی.</p>
+                </details>
+                <details>
+                    <summary>ساعت کاری باشگاه چطوره؟</summary>
+                    <p>شنبه تا چهارشنبه ۶ صبح تا ۱۱ شب، پنجشنبه‌ها ۸ تا ۱۸ و جمعه‌ها ۹ تا ۱۴.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div>
+                <b>آهن</b>
+                <p>تهران، پونک، خیابان نمونه، پلاک ۲۴</p>
+            </div>
+            <a dir="ltr" href="tel:02112345678">0913568482</a>
+        </div>
+    </footer>
+
+    <script src="bashgah.js"></script>
+</body>
+</html>

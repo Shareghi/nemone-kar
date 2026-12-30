@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pc shop | فروشگاه قطعات کامپیوتر</title>
+    <link rel="stylesheet" href="pc_shop.css">
+
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="wrap bar">
+            <a class="logo" href="index.html">pc<span>shop</span></a>
+
+            <div class="search">
+                <input id="search" type="search" placeholder="جستجوی محصول، مثلاً کیبورد..." autocomplete="off">
+            </div>
+
+            <button id="cart-btn" class="cart-btn" aria-label="سبد خرید">
+                سبد خرید
+                <span id="cart-count" class="badge">0</span>
+            </button>
+        </div>
+
+        <nav class="cats wrap" id="cats"></nav>
+    </header>
+
+    <main class="wrap">
+
+        <section class="banner">
+            <div>
+                <p class="tag">فروش ویژه</p>
+                <h1>بهترین قطعات سیستم گیمینگ</h1>
+                <p>کارت گرافیک، رم، کیبورد و موس با ارسال سریع و ضمانت اصالت.</p>
+                <a class="btn" href="#products">دیدن محصولات</a>
+            </div>
+        </section>
+
+        <section class="perks">
+            <div><b>ارسال سریع</b><span>به سراسر کشور</span></div>
+            <div><b>ضمانت اصالت</b><span>همه‌ی کالاها اورجینال</span></div>
+            <div><b>پشتیبانی</b><span>هر روز هفته</span></div>
+            <div><b>بازگشت کالا</b><span>تا ۷ روز</span></div>
+        </section>
+
+        <section id="products">
+            <div class="toolbar">
+                <h2 id="title">همه‌ی محصولات</h2>
+                <div class="tools">
+                    <span id="count"></span>
+                    <select id="sort" aria-label="مرتب‌سازی">
+                        <option value="default">مرتب‌سازی: پیش‌فرض</option>
+                        <option value="cheap">ارزان‌ترین</option>
+                        <option value="expensive">گران‌ترین</option>
+                        <option value="rating">بیشترین امتیاز</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="grid" class="grid"></div>
+            <p id="empty" class="empty" hidden>محصولی با این مشخصات پیدا نشد.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <b>pc shop</b>
+            <span>فروشگاه آنلاین قطعات کامپیوتر</span>
+        </div>
+    </footer>
+
+    <div id="overlay" class="overlay" hidden></div>
+    <aside id="drawer" class="drawer" aria-hidden="true">
+        <div class="drawer-head">
+            <h3>سبد خرید</h3>
+            <button id="close-cart" aria-label="بستن">✕</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="drawer-foot">
+            <div class="total"><span>جمع کل</span><b id="total">۰</b></div>
+            <button id="checkout" class="btn full">ادامه و پرداخت</button>
+        </div>
+    </aside>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="pc_shop.js"></script>
+</body>
+</html>
